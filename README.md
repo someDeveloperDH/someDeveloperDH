@@ -1,0 +1,31 @@
+# 박동혁 | AI Engineer
+
+안녕하세요. NLP, Computer Vision 및 Robotics를 바탕으로 AI 시스템을 개발하고 있습니다.
+
+네이버 부스트캠프 AI Tech 7기
+
+## 관심 분야
+
+- **AI Agent & NLP** — SLM, 멀티 에이전트, 모델 파인튜닝 및 평가
+- **Computer Vision** — 객체 탐지, 다중 객체 추적, 영상 분석
+- **Robotics** — ROS 2, Isaac Sim, ACT 모방학습
+- **AI Application** — 데이터 파이프라인, 모델 서빙 및 서비스 구현
+
+## Featured Projects
+
+| Project | Overview | Tech |
+| --- | --- | --- |
+| [SLM Privacy Agent](https://github.com/someDeveloperDH/slm-privacy-agent) | 한국어 은행 모의 환경의 개인정보 보호를 위한 4B급 SLM 기반 Defender 오케스트레이션 및 실험 | Python · SLM · Fine-tuning |
+| [CCTV Digital Twin](https://github.com/someDeveloperDH/cctv-digital-twin) | 무인매장 CCTV 기반 고객 행동 분석과 디지털 트윈 KPI 예측. 영상 분석 파이프라인과 다중 KPI 예측 모델 구현 참여 | Python · YOLOv8 · BoT-SORT · FastAPI · React |
+| [Robot Autonomous Loading](https://github.com/someDeveloperDH/robot-autonomous-loading) | Duckiebot 주행 및 SO-101 적재 시뮬레이션과 ACT 모방학습 | Isaac Sim · ROS 2 · ACT |
+| [ResumeCopilot](https://github.com/someDeveloperDH/resume-copilot) | 자기소개서 코칭 CLI를 위한 멀티 에이전트 아키텍처 설계 및 데이터 구축 참여 | Python · AI Agents |
+| [WITY](https://github.com/someDeveloperDH/wity) | 장소 리뷰 기반 맞춤형 당일 일정 추천 서비스. 리뷰 수집, Streamlit UI, 검색 시스템 연동 담당 | LangChain · HyperCLOVA X · Streamlit · Milvus |
+
+## Skills
+
+| 분야 | 기술 |
+| --- | --- |
+| ML & NLP | Python, PyTorch, Hugging Face, LangChain, SLM |
+| Computer Vision | OpenCV, YOLO, RF-DETR |
+| Robotics | ROS 2, Isaac Sim, ACT |
+| Application & Data | FastAPI, Streamlit, React, SQLite, Milvus |
