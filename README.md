@@ -26,7 +26,7 @@
 | [WITY](https://github.com/someDeveloperDH/wity) | 장소 리뷰 기반 맞춤형 당일 일정 추천 서비스. 리뷰 수집, Streamlit UI, 검색 시스템 연동 담당 | LangChain · HyperCLOVA X · Streamlit · Milvus |
 
 <details>
-<summary>그 외 프로젝트 (4개)</summary>
+<summary>그 외 프로젝트 (8개)</summary>
 
 ### Computer Vision
 
@@ -40,6 +40,13 @@
 ### LLM & RAG
 
 - [Team EA](https://github.com/someDeveloperDH/Team_EA) — PDF 문서 검색 및 LLM 응답 서비스 (Private)
+
+### NLP · 네이버 부스트캠프 AI Tech
+
+- [Semantic Text Similarity (STS)](https://github.com/boostcampaitech7/level1-semantictextsimilarity-nlp-09) — 문장 쌍의 의미적 유사도 예측 모델 개발
+- [Open-Domain Question Answering](https://github.com/boostcampaitech7/level2-mrc-nlp-09) — Sparse/Dense Retrieval, Reranking, MRC 기반 RAG 질의응답
+- [Data-Centric Topic Classification](https://github.com/boostcampaitech7/level2-nlp-datacentric-nlp-09) — 데이터 중심 접근을 통한 뉴스 제목 주제 분류
+- [Korean Exam QA](https://github.com/boostcampaitech7/level2-nlp-generationfornlp-nlp-10-lv3) — 소형 생성 모델 기반 한국어 수능형 질의응답 및 추론
 
 </details>
 
