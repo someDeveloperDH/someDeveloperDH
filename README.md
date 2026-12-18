@@ -29,7 +29,9 @@
 <summary>그 외 프로젝트 (4개)</summary>
 
 - [Repair Estimate Service](https://github.com/someDeveloperDH/Repair_estimate_service) — 신발 손상 분석 및 수선 견적 서비스 개발
-- 비공개 프로젝트 3개
+- [Shoe Detection](https://github.com/someDeveloperDH/shoe-detection) — 신발 종류 및 손상 부위 탐지 모델 학습·평가 (Private)
+- [Federated Learning Hospital](https://github.com/someDeveloperDH/federated-learning-hospital) — 병원 데이터 기반 연합학습 프로젝트 (Private)
+- [Team EA](https://github.com/someDeveloperDH/Team_EA) — PDF 문서 검색 및 LLM 응답 서비스 (Private)
 
 </details>
 
