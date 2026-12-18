@@ -25,6 +25,14 @@
 | [ResumeCopilot](https://github.com/someDeveloperDH/resume-copilot) | 자기소개서 코칭 CLI를 위한 멀티 에이전트 아키텍처 설계 및 데이터 구축 참여 | Python · AI Agents |
 | [WITY](https://github.com/someDeveloperDH/wity) | 장소 리뷰 기반 맞춤형 당일 일정 추천 서비스. 리뷰 수집, Streamlit UI, 검색 시스템 연동 담당 | LangChain · HyperCLOVA X · Streamlit · Milvus |
 
+<details>
+<summary>그 외 프로젝트 (4개)</summary>
+
+- [Repair Estimate Service](https://github.com/someDeveloperDH/Repair_estimate_service) — 신발 손상 분석 및 수선 견적 서비스 개발
+- 비공개 프로젝트 3개
+
+</details>
+
 ## Skills
 
 | 분야 | 기술 |
